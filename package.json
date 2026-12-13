@@ -1,0 +1,16 @@
+{
+  "name": "nexora-baileys",
+  "version": "1.0.0",
+  "description": "Modern WhatsApp Web API Library for Node.js.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "noxen",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "WhiskeySockets/Baileys",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
